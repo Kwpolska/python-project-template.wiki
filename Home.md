@@ -3,6 +3,6 @@ Hello, and welcome to the Python Project Template wiki.  You can read on the fol
 Table of Contents
 =================
 
- * [README], containing all the basics and a how-to
- * [License], for lawyers and such
- * [Components] of the PyPT
+ * [README][README], containing all the basics and a how-to
+ * [License][License], for lawyers and such
+ * [Components][Components] of the PyPT
