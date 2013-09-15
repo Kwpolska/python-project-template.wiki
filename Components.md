@@ -1,7 +1,7 @@
 Table of Contents/Directory Tree
 ================================
 
-* [bin/][bin]
+* [bin/][#bin]
 * docs/
   * conf.py
   * html/
