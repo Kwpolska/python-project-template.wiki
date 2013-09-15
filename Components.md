@@ -2,19 +2,19 @@ Table of Contents/Directory Tree
 ================================
 
 * [bin/tEmplate](Components#bin)
-* [docs/](Components/#docs)
-  * [conf.py](Components/#confpy)
-  * [html/](Components/#html)
-  * [CHANGELOG.rst, CONTRIBUTING.rst, LICENSE.rst, README.rst, index.rst](Components/#rst-files)
-* [CHANGELOG.rst, CONTRIBUTING.rst, LICENSE{,.PyPT}, README{,.PyPT,rst}](Components/#rst-files)
-* [QT-ADDONS/resources.py](Components/#QT-ADDONS-resourcespy)
-* [tEmplate/](Components/#template)
-* [PKGBUILD{,-git,-2,-2-git}](Components/#pkgbuild)
-* [release](Components/release)
-* [.pypt](Components/#pypt)
-* [.travis.yml](Components/#travisyml)
-* [setup.py](Components/#setuppy)
-* [tests.py](Components/#testspy)
+* [docs/](Components#docs)
+  * [conf.py](Components#confpy)
+  * [html/](Components#html)
+  * [CHANGELOG.rst, CONTRIBUTING.rst, LICENSE.rst, README.rst, index.rst](Components#rst-files)
+* [CHANGELOG.rst, CONTRIBUTING.rst, LICENSE{,.PyPT}, README{,.PyPT,rst}](Components#rst-files)
+* [QT-ADDONS/resources.py](Components#QT-ADDONS-resourcespy)
+* [tEmplate/](Components#template)
+* [PKGBUILD{,-git,-2,-2-git}](Components#pkgbuild)
+* [release](Componentsrelease)
+* [.pypt](Components#pypt)
+* [.travis.yml](Components#travisyml)
+* [setup.py](Components#setuppy)
+* [tests.py](Components#testspy)
 
 bin/
 ====
