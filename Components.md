@@ -31,6 +31,11 @@ conf.py
 -------
 
 This is a configuration for Sphinx, which may or may not work for everyone.
+html
+----
+
+A sample file to upload to the PyPI as your “project documentation” to
+redirect to ReadTheDocs.
 
 RST files
 ---------
