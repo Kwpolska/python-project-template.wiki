@@ -1,13 +1,13 @@
 Table of Contents/Directory Tree
 ================================
 
-* [bin/tEmplate](Components#bin)
+* [bin/tEmplate](Components#bintemplate)
 * [docs/](Components#docs)
   * [conf.py](Components#confpy)
   * [html/](Components#html)
   * [CHANGELOG.rst, CONTRIBUTING.rst, LICENSE.rst, README.rst, index.rst](Components#rst-files)
 * [CHANGELOG.rst, CONTRIBUTING.rst, LICENSE{,.PyPT}, README{,.PyPT,rst}](Components#rst-files)
-* [QT-ADDONS/resources.py](Components#QT-ADDONS-resourcespy)
+* [QT-ADDONS/resources.py](Components#QT-ADDONSresourcespy)
 * [tEmplate/](Components#template)
 * [PKGBUILD{,-git,-2,-2-git}](Components#pkgbuild)
 * [release](Componentsrelease)
@@ -16,11 +16,8 @@ Table of Contents/Directory Tree
 * [setup.py](Components#setuppy)
 * [tests.py](Components#testspy)
 
-bin/
-====
-
-tEmplate
---------
+bin/tEmplate
+============
 
 A sample file used for running an app.
 
@@ -31,8 +28,8 @@ conf.py
 -------
 
 This is a configuration for Sphinx, which may or may not work for everyone.
-html
-----
+html/
+-----
 
 A sample file to upload to the PyPI as your “project documentation” to
 redirect to ReadTheDocs.
