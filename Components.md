@@ -1,0 +1,24 @@
+Table of Contents/Directory Tree
+================================
+
+* [bin/][bin]
+* docs/
+  * conf.py
+  * html/
+  * CHANGELOG.rst, CONTRIBUTING.rst, LICENSE.rst, README.rst, index.rst
+* CHANGELOG.rst, CONTRIBUTING.rst, LICENSE{,.PyPT}, README{,.PyPT,rst}
+* QT-ADDONS/resources.py
+* tEmplate/
+* PKGBUILD{,-git,-2,-2-git}
+* release, .pypt
+* .travis.yml
+* setup.py
+* tests.py
+
+bin/
+====
+
+* tEmplate
+
+  A sample file used for running an app.
+
