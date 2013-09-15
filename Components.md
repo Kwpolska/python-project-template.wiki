@@ -10,7 +10,7 @@ Table of Contents/Directory Tree
 * [QT-ADDONS/resources.py](Components#QT-ADDONSresourcespy)
 * [tEmplate/](Components#template)
 * [PKGBUILD{,-git,-2,-2-git}](Components#pkgbuild)
-* [release](Componentsrelease)
+* [release](Components#release)
 * [.pypt](Components#pypt)
 * [.travis.yml](Components#travisyml)
 * [setup.py](Components#setuppy)
