@@ -12,6 +12,10 @@ Table of Contents/Directory Tree
 * [PKGBUILD{,-git,-2,-2-git}](Components#pkgbuild)
 * [release](Components#release)
 * [.pypt](Components#pypt)
+  * [config](Components#config)
+  * [hooks](Components#hooks)
+  * [LICENSE.PyPT, README.rst](Components#licensepypt-readmerst)
+  * and a few other scripts you should not care about
 * [.travis.yml](Components#travisyml)
 * [setup.py](Components#setuppy)
 * [tests.py](Components#testspy)
