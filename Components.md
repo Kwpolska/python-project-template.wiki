@@ -15,7 +15,7 @@ Table of Contents/Directory Tree
   * [config](Components#config)
   * [hooks](Components#hooks)
   * [LICENSE.PyPT, README.rst](Components#licensepypt-readmerst)
-  * and a few other scripts you should not care about
+  * and [a few other scripts you should not care about](Components#a-few-other-scripts-you-should-not-care-about)
 * [.travis.yml](Components#travisyml)
 * [setup.py](Components#setuppy)
 * [tests.py](Components#testspy)
@@ -95,31 +95,6 @@ support), I will do it!
 
 Configuration and data files for PyPT.
 
-hooks/
-------
-
-Hooks that are run by the release scripts.
-
-### pre-sdist.hook
-
-Running right before creating tarballs.
-
-LICENSE.PyPT, README.rst
-------------------------
-
-documentation.
-
-aursend
--------
-
-A script for uploading packages to the AUR.
-
-commitlog
----------
-
-A hacky script for creating **commit** messages and change**log** entries.
-Does not work on its own, needs the release scripts.
-
 config
 ------
 
@@ -136,8 +111,33 @@ Config options for the entire template.  Options include:
 * `$AURNAME` — name for the AUR package.  Used only for `$AURTYPE == app`,
   moreover it **does not affect PKGBUILDs.**
 
-localegen
----------
+hooks/
+------
+
+Hooks that are run by the release scripts.
+
+### pre-sdist.hook
+
+Running right before creating tarballs.
+
+LICENSE.PyPT, README.rst
+------------------------
+
+documentation.
+
+A few other scripts you should not care about
+---------------------------------------------
+
+### aursend
+
+A script for uploading packages to the AUR.
+
+### commitlog
+
+A hacky script for creating **commit** messages and change**log** entries.
+Does not work on its own, needs the release scripts.
+
+### localegen
 
 A script for generating locales.
 
