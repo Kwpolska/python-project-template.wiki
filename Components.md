@@ -2,6 +2,7 @@ Table of Contents/Directory Tree
 ================================
 
 * [bin/](Components#bin)
+  * [tEmplate](Components#template)
 * docs/
   * conf.py
   * html/
@@ -18,7 +19,12 @@ Table of Contents/Directory Tree
 bin/
 ====
 
-* tEmplate
-
+tEmplate
+--------
   A sample file used for running an app.
 
+docs/
+=====
+
+conf.py
+-------
