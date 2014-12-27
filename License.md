@@ -11,7 +11,7 @@ HOWEVER, the following files must remain under the BSD license:
 
 The README file for PyPT MAY NOT be relicensed.
 
-Copyright © 2013–2014, Chris “Kwpolska” Warrick.
+Copyright © 2013–2014, Chris Warrick.
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without

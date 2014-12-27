@@ -78,8 +78,7 @@ could use them:
    [.pypt/config](Components#config) to `app`;
  * use all if `$AURTYPE` in [.pypt/config](Components#config) is `python`.
 
-In any case, you may need to change some names if you aren’t Chris
-“Kwpolska” Warrick.
+In any case, you may need to change some names if you aren’t Chris Warrick.
 
 release
 =======
