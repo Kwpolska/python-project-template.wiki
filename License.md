@@ -4,14 +4,26 @@ commercial (a.k.a. proprietary) license, you must contact me first.
 
 HOWEVER, the following files must remain under the BSD license:
 
- * /.pypt/aursend
- * /.pypt/commitlog
- * /.pypt/localegen
- * /release
+* /.pypt/aursend
+* /.pypt/commitlog
+* /.pypt/localegen
+* /.pypt/README.PyPT
+* /.pypt/LICENSE.PyPT
+* /docs/CONTRIBUTING.rst
+* /CONTRIBUTING.rst
+* /release
+
 
 The README file for PyPT MAY NOT be relicensed.
 
-Copyright © 2013–2014, Chris Warrick.
+The actual license is: (the name may have been replaced by yours if you did the
+Getting up to speed in 15 easy steps, it was mine originally, and the
+version in .pypt/ should reflect that.)
+
+LICENSE
+-------
+
+Copyright © 2013-2015, Chris Warrick.
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
