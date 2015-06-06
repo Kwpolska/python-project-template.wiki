@@ -127,10 +127,6 @@ documentation.
 A few other scripts you should not care about
 ---------------------------------------------
 
-### aursend
-
-A script for uploading packages to the AUR.
-
 ### commitlog
 
 A hacky script for creating **commit** messages and change**log** entries.
