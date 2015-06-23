@@ -9,7 +9,7 @@ Table of Contents/Directory Tree
 * [CHANGELOG.rst, CONTRIBUTING.rst, LICENSE{,.PyPT}, README{,.PyPT,rst}](Components#rst-files)
 * [QT-ADDONS/resources.py](Components#QT-ADDONSresourcespy)
 * [tEmplate/](Components#template)
-* [PKGBUILD{,-git,-2,-2-git}](Components#pkgbuild)
+* [PKGBUILD{,-git}](Components#pkgbuild)
 * [release](Components#release)
 * [.pypt](Components#pypt)
   * [config](Components#config)
@@ -68,26 +68,13 @@ A sample, almost-empty Python file.
 PKGBUILD\*
 ==========
 
-PKGBUILD files for Arch Linux users.  There are a few ways in which you
-could use them:
-
- * remove altogether if you do not want to upload them to the AUR and set
-   `$AURTYPE` in [.pypt/config](Components#config) to `none` (and the
-   [release](Components#release) script automates that);
- * remove those with -2- if you set `$AURTYPE` in
-   [.pypt/config](Components#config) to `app`;
- * use all if `$AURTYPE` in [.pypt/config](Components#config) is `python`.
-
-In any case, you may need to change some names if you aren’t Chris Warrick.
+PKGBUILD files for Arch Linux users.  You can use them or delete them.  You may
+need to change some names if you aren’t Chris Warrick.
 
 release
 =======
 
 A sophisticated, automated script for releasing.
-
-Note that currently it does not handle GitHub releases.  This is a planned
-features, though.  As soon as this will be possible (i.e. it gets API
-support), I will do it!
 
 .pypt
 =====
@@ -101,14 +88,11 @@ Config options for the entire template.  Options include:
 
 * `$PROJECT` — human-friendly project name.
 * `$PROJECTLC` — computer-friendly project name.
+* `$GITUSER` — GitHub username.
 * `$GITREPO` — git repository name.
 * `$LOCALETYPE` — locale type.  One of `none`, `gettext`, `pyqt4`,
   `pyside`
 * `$PYTHON2`, `$PYTHON3` — Python versions supported.
-* `$AURTYPE` — type of AUR packages to create.  One of `none`, `python`,
-  `app`.
-* `$AURNAME` — name for the AUR package.  Used only for `$AURTYPE == app`,
-  moreover it **does not affect PKGBUILDs.**
 
 hooks/
 ------
