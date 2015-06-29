@@ -15,6 +15,7 @@ Table of Contents/Directory Tree
   * [config](Components#config)
   * [hooks](Components#hooks)
   * [LICENSE.PyPT, README.rst](Components#licensepypt-readmerst)
+  * [PYPT-UPDATE](Components#PYPT-UPDATE)
   * and [a few other scripts you should not care about](Components#a-few-other-scripts-you-should-not-care-about)
 * [.travis.yml](Components#travisyml)
 * [setup.py](Components#setuppy)
@@ -91,7 +92,7 @@ Config options for the entire template.  Options include:
 * `$GITUSER` — GitHub username.
 * `$GITREPO` — git repository name.
 * `$LOCALETYPE` — locale type.  One of `none`, `gettext`, `pyqt4`,
-  `pyside`
+  `pyside`; accepts a `-tx` suffix for Transifex locale support.
 * `$PYTHON2`, `$PYTHON3` — Python versions supported.
 
 hooks/
@@ -108,6 +109,12 @@ LICENSE.PyPT, README.rst
 
 documentation.
 
+PYPT-UPDATE
+-----------
+
+A script to update PyPT across all your repositories.  You must copy it
+somewhere else and edit it accordingly.
+
 A few other scripts you should not care about
 ---------------------------------------------
 
@@ -119,6 +126,10 @@ Does not work on its own, needs the release scripts.
 ### localegen
 
 A script for generating locales.
+
+### .pypt/ghrel
+
+A script for creating GitHub Releases.  Can also work standalone.
 
 .travis.yml
 ===========
