@@ -141,12 +141,10 @@ setup.py
 
 A bare-bones `setup.py` file.
 
-tests.py
-========
+tests/
+======
 
-Tests.  Included are some *Is My Python Sane?* tests.  Failure to pass
-them should result in bugs report to whoever created your Python
-implementation, and (optionally) ranty blog posts.
+Tests.  Included are some *Is My Python Sane?* tests.  They are guaranteed to
+pass.
 
-Also, there is NO WAY those tests could actually fail due to hardware
-problems.
+Using `py.test`-style tests.
