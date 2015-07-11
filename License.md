@@ -7,9 +7,6 @@ HOWEVER, the following files must remain under the BSD license:
 * /.pypt/commitlog
 * /.pypt/ghrel
 * /.pypt/localegen
-* /.pypt/PYPT-UPDATE
-* /.pypt/README.rst
-* /.pypt/LICENSE.PyPT
 * /docs/CONTRIBUTING.rst
 * /CONTRIBUTING.rst
 * /release

@@ -5,10 +5,10 @@ Table of Contents/Directory Tree
 * [docs/](Components#docs)
   * [conf.py](Components#confpy)
   * [html/](Components#html)
-  * [CHANGELOG.rst, CONTRIBUTING.rst, LICENSE.rst, README.rst, index.rst](Components#rst-files)
-* [CHANGELOG.rst, CONTRIBUTING.rst, LICENSE{,.PyPT}, README{,.PyPT,rst}](Components#rst-files)
+  * [CHANGELOG.rst, CONTRIBUTING.rst, LICENSE.rst, README.rst, index.rst](Components#rest-files)
+* [CHANGELOG.rst, CONTRIBUTING.rst, LICENSE{,.PyPT}, README{,.PyPT,rst}](Components#rest-files)
 * [QT-ADDONS/resources.py](Components#QT-ADDONSresourcespy)
-* [tEmplate/](Components#template)
+* [Python package](Components#python-package)
 * [PKGBUILD{,-git}](Components#pkgbuild)
 * [release](Components#release)
 * [.pypt](Components#pypt)
@@ -39,8 +39,8 @@ html/
 A sample file to upload to the PyPI as your “project documentation” to
 redirect to ReadTheDocs.
 
-RST files
----------
+reST files
+----------
 
 Those are sample files, some of which are copyrighted, others are
 PyPT-related.  Please make sure to read through all of them and decide
@@ -53,8 +53,8 @@ QT-ADDONS/resources.py
 
 A resources-switcher for PyQt4/PySide projects.
 
-tEmplate/
-=========
+Python package
+==============
 
 \_\_init\_\_.py
 ---------------
@@ -118,12 +118,12 @@ somewhere else and edit it accordingly.
 A few other scripts you should not care about
 ---------------------------------------------
 
-### commitlog
+### .pypt/commitlog
 
 A hacky script for creating **commit** messages and change**log** entries.
 Does not work on its own, needs the release scripts.
 
-### localegen
+### .pypt/localegen
 
 A script for generating locales.
 
