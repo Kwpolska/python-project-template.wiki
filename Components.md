@@ -1,7 +1,6 @@
 Table of Contents/Directory Tree
 ================================
 
-* [bin/tEmplate](Components#bintemplate)
 * [docs/](Components#docs)
   * [conf.py](Components#confpy)
   * [html/](Components#html)
@@ -20,11 +19,6 @@ Table of Contents/Directory Tree
 * [.travis.yml](Components#travisyml)
 * [setup.py](Components#setuppy)
 * [tests.py](Components#testspy)
-
-bin/tEmplate
-============
-
-A sample file used for running an app.
 
 docs/
 =====
@@ -139,7 +133,8 @@ Configuration for Travis CI.
 setup.py
 ========
 
-A bare-bones `setup.py` file.
+A `setup.py` file that could be good enough for people, and that supports
+`entry_points` (see <https://go.chriswarrick.com.entry_points>).
 
 tests/
 ======
