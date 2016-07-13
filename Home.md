@@ -1,7 +1,5 @@
-Hello, and welcome to the Python Project Template wiki.  You can read on the following things:
-
-Table of Contents
-=================
+Python Project Template (PyPT) is a sophisticated template for new Python
+projects, following community best practices and automating releases.
 
  * [[README|README]], containing all the basics and a how-to
  * [[License|License]], for lawyers and such

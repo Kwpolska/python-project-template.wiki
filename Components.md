@@ -6,7 +6,6 @@ Table of Contents/Directory Tree
   * [html/](Components#html)
   * [CHANGELOG.rst, CONTRIBUTING.rst, LICENSE.rst, README.rst, index.rst](Components#rest-files)
 * [CHANGELOG.rst, CONTRIBUTING.rst, LICENSE{,.PyPT}, README{,.PyPT,rst}](Components#rest-files)
-* [QT-ADDONS/resources.py](Components#QT-ADDONSresourcespy)
 * [Python package](Components#python-package)
 * [PKGBUILD{,-git}](Components#pkgbuild)
 * [release](Components#release)
@@ -19,6 +18,7 @@ Table of Contents/Directory Tree
 * [.travis.yml](Components#travisyml)
 * [setup.py](Components#setuppy)
 * [tests.py](Components#testspy)
+* [pypt-extras/](Components#pypt-extras)
 
 docs/
 =====
@@ -41,11 +41,6 @@ PyPT-related.  Please make sure to read through all of them and decide
 whether you need them or not!
 
 Some of them are also in the repository root, in multiple copies.
-
-QT-ADDONS/resources.py
-======================
-
-A resources-switcher for PyQt4/PySide projects.
 
 Python package
 ==============
@@ -96,7 +91,11 @@ Hooks that are run by the release scripts.
 
 ### pre-sdist.hook
 
-Running right before creating tarballs.
+Run right before creating tarballs.
+
+### post-release.hook
+
+Run after the release is complete.
 
 LICENSE.PyPT, README.rst
 ------------------------
@@ -143,3 +142,9 @@ Tests.  Included are some *Is My Python Sane?* tests.  They are guaranteed to
 pass.
 
 Using `py.test`-style tests.
+
+pypt-extras/
+============
+
+Contains a resource switcher for PyQt/PySide projects and a sample post-release hook for AUR
+package updates.

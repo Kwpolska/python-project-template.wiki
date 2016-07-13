@@ -7,10 +7,13 @@ HOWEVER, the following files must remain under the BSD license:
 * /.pypt/commitlog
 * /.pypt/ghrel
 * /.pypt/localegen
+* /.pypt/PYPT-UPDATE
+* /.pypt/README.rst
+* /.pypt/LICENSE.PyPT
+* /pypt-extras/AUR\_post-release.hook
 * /docs/CONTRIBUTING.rst
 * /CONTRIBUTING.rst
 * /release
-
 
 The README file for PyPT MAY NOT be relicensed.
 
