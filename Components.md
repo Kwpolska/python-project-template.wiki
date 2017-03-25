@@ -5,20 +5,20 @@ Table of Contents/Directory Tree
   * [conf.py](Components#confpy)
   * [html/](Components#html)
   * [CHANGELOG.rst, CONTRIBUTING.rst, LICENSE.rst, README.rst, index.rst](Components#rest-files)
-* [CHANGELOG.rst, CONTRIBUTING.rst, LICENSE{,.PyPT}, README{,.PyPT,rst}](Components#rest-files)
+* [CHANGELOG.rst, CONTRIBUTING.rst, LICENSE, README{,.rst}](Components#rest-files)
 * [Python package](Components#python-package)
 * [PKGBUILD{,-git}](Components#pkgbuild)
 * [release](Components#release)
 * [.pypt](Components#pypt)
   * [config](Components#config)
   * [hooks](Components#hooks)
-  * [LICENSE.PyPT, README.rst](Components#licensepypt-readmerst)
-  * [PYPT-UPDATE](Components#PYPT-UPDATE)
   * and [a few other scripts you should not care about](Components#a-few-other-scripts-you-should-not-care-about)
 * [.travis.yml](Components#travisyml)
 * [setup.py](Components#setuppy)
-* [tests.py](Components#testspy)
-* [pypt-extras/Qt](Components#pypt-extras-Qt)
+* [tests/](Components#tests)
+* [pypt-extras/Qt](Components#pypt-extrasqt)
+* [pypt-extras/AUR/](Components#pypt-extrasaur)
+* [PYPT-UPDATE-outside](Components#PYPT-UPDATE-outside)
 
 docs/
 =====
@@ -27,18 +27,18 @@ conf.py
 -------
 
 This is a configuration for Sphinx, which may or may not work for everyone.
+
 html/
 -----
 
 A sample file to upload to the PyPI as your “project documentation” to
-redirect to ReadTheDocs.
+redirect to ReadTheDocs. (Not necessary)
 
 reST files
 ----------
 
-Those are sample files, some of which are copyrighted, others are
-PyPT-related.  Please make sure to read through all of them and decide
-whether you need them or not!
+Those are sample files, some of which are copyrighted.  Please make sure to
+read through all of them and decide whether you need them or not!
 
 Some of them are also in the repository root, in multiple copies.
 
@@ -97,17 +97,6 @@ Run right before creating tarballs.
 
 Run after the release is complete.
 
-LICENSE.PyPT, README.rst
-------------------------
-
-documentation.
-
-PYPT-UPDATE
------------
-
-A script to update PyPT across all your repositories.  You must copy it
-somewhere else and edit it accordingly.
-
 A few other scripts you should not care about
 ---------------------------------------------
 
@@ -153,3 +142,9 @@ pypt-extras/AUR/
 
 A sample post-release hook for AUR package updates and automation for updating
 AUR packages in a virtual machine. (See README for details!)
+
+PYPT-UPDATE (outside)
+=====================
+
+A script to update PyPT across all your repositories.  You must copy it
+somewhere else and edit it accordingly.
