@@ -18,7 +18,7 @@ Table of Contents/Directory Tree
 * [.travis.yml](Components#travisyml)
 * [setup.py](Components#setuppy)
 * [tests.py](Components#testspy)
-* [pypt-extras/](Components#pypt-extras)
+* [pypt-extras/Qt](Components#pypt-extras-Qt)
 
 docs/
 =====
@@ -133,7 +133,7 @@ setup.py
 ========
 
 A `setup.py` file that could be good enough for people, and that supports
-`entry_points` (see <https://go.chriswarrick.com.entry_points>).
+`entry_points` (see <https://go.chriswarrick.com/entry_points>).
 
 tests/
 ======
@@ -143,8 +143,13 @@ pass.
 
 Using `py.test`-style tests.
 
-pypt-extras/
-============
+pypt-extras/Qt/
+===============
 
-Contains a resource switcher for PyQt/PySide projects and a sample post-release hook for AUR
-package updates.
+A resource switcher for PyQt/PySide projects
+
+pypt-extras/AUR/
+================
+
+A sample post-release hook for AUR package updates and automation for updating
+AUR packages in a virtual machine. (See README for details!)
