@@ -18,7 +18,7 @@ Table of Contents/Directory Tree
 * [tests/](Components#tests)
 * [pypt-extras/Qt](Components#pypt-extrasqt)
 * [pypt-extras/AUR/](Components#pypt-extrasaur)
-* [PYPT-UPDATE-outside](Components#PYPT-UPDATE-outside)
+* [PYPT-UPDATE-outside](Components#pypt-update-outside)
 
 docs/
 =====
