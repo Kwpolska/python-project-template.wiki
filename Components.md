@@ -83,6 +83,8 @@ Config options for the entire template.  Options include:
 * `$LOCALETYPE` — locale type.  One of `none`, `gettext`, `pyqt4`,
   `pyside`; accepts a `-tx` suffix for Transifex locale support.
 * `$PYTHON2`, `$PYTHON3` — Python versions supported.
+* `$AUR_GIT_PACKAGE` — Whether or not to create AUR -git packages. (true/false)
+* `$AUR_PKGNAME`, `$AUR_PKGNAME_GIT` — AUR package names. You still need to edit PKGBUILDs!
 
 hooks/
 ------
