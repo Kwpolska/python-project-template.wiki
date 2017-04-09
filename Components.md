@@ -48,7 +48,13 @@ Python package
 \_\_init\_\_.py
 ---------------
 
-A sample \_\_init\_\_.py file with the license and a few additional headers.
+A sample `__init__.py` file with the license and a few additional headers.
+
+\_\_main\_\_.py
+---------------
+
+A sample `__main__.py` file, compatible with `entry_points` and direct usage
+with `-m`.
 
 template.py
 -----------
