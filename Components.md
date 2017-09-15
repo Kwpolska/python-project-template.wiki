@@ -18,7 +18,7 @@ Table of Contents/Directory Tree
 * [tests/](Components#tests)
 * [pypt-extras/Qt](Components#pypt-extrasqt)
 * [pypt-extras/AUR/](Components#pypt-extrasaur)
-* [PYPT-UPDATE-outside](Components#pypt-update-outside)
+* [PYPT-UPDATE (outside)](Components#pypt-update-outside)
 
 docs/
 =====
@@ -129,21 +129,20 @@ Configuration for Travis CI.
 setup.py
 ========
 
-A `setup.py` file that could be good enough for people, and that supports
+A `setup.py` file that should be good enough for most people, and that supports
 `entry_points` (see <https://go.chriswarrick.com/entry_points>).
 
 tests/
 ======
 
 Tests.  Included are some *Is My Python Sane?* tests.  They are guaranteed to
-pass.
-
-Using `py.test`-style tests.
+pass.  `pytest` is used as the test runner, and the tests are written using
+`pytest` syntax.
 
 pypt-extras/Qt/
 ===============
 
-A resource switcher for PyQt/PySide projects
+A resource switcher for PyQt/PySide projects.
 
 pypt-extras/AUR/
 ================
