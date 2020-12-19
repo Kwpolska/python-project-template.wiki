@@ -6,6 +6,7 @@ Table of Contents/Directory Tree
   * [html/](Components#html)
   * [CHANGELOG.rst, CONTRIBUTING.rst, LICENSE.rst, README.rst, index.rst](Components#rest-files)
 * [CHANGELOG.rst, CONTRIBUTING.rst, LICENSE, README{,.rst}](Components#rest-files)
+* [.github/workflows/ci.yml](Components#github-actions)
 * [Python package](Components#python-package)
 * [PKGBUILD{,-git}](Components#pkgbuild)
 * [release](Components#release)
@@ -13,7 +14,6 @@ Table of Contents/Directory Tree
   * [config](Components#config)
   * [hooks](Components#hooks)
   * and [a few other scripts you should not care about](Components#a-few-other-scripts-you-should-not-care-about)
-* [.travis.yml](Components#travisyml)
 * [setup.py](Components#setuppy)
 * [tests/](Components#tests)
 * [pypt-extras/Qt](Components#pypt-extrasqt)
@@ -41,6 +41,13 @@ Those are sample files, some of which are copyrighted.  Please make sure to
 read through all of them and decide whether you need them or not!
 
 Some of them are also in the repository root, in multiple copies.
+
+GitHub Actions
+==============
+
+The workflow for GitHub Actions lives in ``.github/workflows/ci.yml``. It will
+run tests on Ubuntu, Windows and macOS, using multiple Python versions,
+including PyPy.
 
 Python package
 ==============
